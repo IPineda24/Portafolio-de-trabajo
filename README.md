@@ -1,36 +1,22 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portafolio de Irvin Pineda
 
-## Getting Started
+Portafolio de proyectos de BI hecho con Next.js y Tailwind CSS, con un diseño tipo perfil de Instagram.
 
-First, run the development server:
+## Correrlo en local
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Se abre en http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Dónde se edita el contenido
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `lib/datos.ts`: perfil, proyectos, experiencia, educación y certificaciones. Para agregar un proyecto basta con sumar un elemento a `proyectos`.
+- `public/proyectos/`: imágenes de cada proyecto. La primera imagen de la lista es la portada en la cuadrícula.
+- `public/perfil.jpg` y `public/cv-irvin-pineda.pdf`: foto y CV.
 
-## Learn More
+## Publicarlo
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+La forma más simple es Vercel: subir la carpeta a un repositorio de GitHub, importarlo en vercel.com y publicar. No necesita configuración extra.
